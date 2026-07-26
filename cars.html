@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Best Flight Booking Sites</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .hidden-items {
+      display: none;
+    }
+
+    .item {
+      padding: 10px;
+      margin: 5px 0;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .makemytrip { background-color: #131ae1; }
+    .skyscanner { background-color: #00a8e8; }
+    .googleflights { background-color: #e951d7; color: black; }
+    .kiwi { background-color: #34a853; }
+    .kayak { background-color: #ff6f00; }
+    .hopper { background-color: #ff69b4; }
+    .cheapoair { background-color: #4db6ac; }
+    .tripdotcom { background-color: #0077b6; }
+    .edreams { background-color: #512da8; }
+    .onetravel { background-color: #37474f; }
+    .priceline { background-color: #2196f3; }
+    .expedia { background-color: #dd0cc1; color: black; }
+    .tripadvisor { background-color: #4caf50; }
+    .booking { background-color: #1e3a8a; }
+    .momondo { background-color: #e91e63; }
+    .skiplagged { background-color: #12b2cb; }
+
+    .show-button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .button a {
+      color: white;
+      background-color: #333;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">BEST CAR BOOKING <br>SITES</h1>
+
+    <div class="list">
+      <div class="column">
+        <div class="item makemytrip"><span>1</span> <a href="https://www.uber.com" target="_blank">Uber</a></div>
+        <div class="item skyscanner"><span>2</span> <a href="https://www.rentcars.com" target="_blank">RentCars</a></div>
+        <div class="item googleflights"><span>3</span> <a href="https://www.hertz.com" target="_blank">Hertz</a></div>
+      </div>
+      <div class="column">
+        <div class="item kiwi"><span>4</span> <a href="https://www.sixt.com" target="_blank">sixth</a></div>
+        <div class="item kayak"><span>5</span> <a href="https://www.rentalcars.com" target="_blank">rantelcars</a></div>
+        <div class="item hopper"><span>6</span> <a href="https://www.booking.com" target="_blank">Autorentals</a></div>
+      </div>
+    </div>
+
+    <!-- Show More Button -->
+    <div class="button">
+      <a href="#" id="showMoreBtn">FIND OUT MORE</a>
+    </div>
+
+    <!-- Hidden Additional Items -->
+    <div id="moreItems" class="list hidden-items">
+      <div class="column">
+        <div class="item cheapoair"><span>7</span> <a href="https://www.vipcars.com/" target="_blank">Vipcras</a></div>
+        <div class="item tripdotcom"><span>8</span> <a href="https://www.edreams.com" target="_blank">cars</a></div>
+        <div class="item edreams"><span>9</span> <a href="https://www.indrive.com" target="_blank">indrive</a></div>
+        <div class="item onetravel"><span>10</span> <a href="https://www.discovercars.com" target="_blank">Discovercars</a></div>
+      </div>
+      <div class="column">
+        <div class="item expedia"><span>11</span> <a href="https://www.driveboo.com" target="_blank">Driveboo</a></div>
+        <div class="item tripadvisor"><span>12</span> <a href="https://www.zestcarrental.com" target="_blank">zestcarrental</a></div>
+        <div class="item booking"><span>13</span> <a href="https://www.ola.com" target="_blank">rapido</a></div>
+        <div class="item momondo"><span>14</span> <a href="https://www.rapido.com" target="_blank">ola</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    document.getElementById("showMoreBtn").addEventListener("click", function(e) {
+      e.preventDefault();
+      document.getElementById("moreItems").classList.remove("hidden-items");
+      this.style.display = "none"; // Hide the button after clicking
+    });
+  </script>
+</body>
+</html>

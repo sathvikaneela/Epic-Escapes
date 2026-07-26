@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .header {
+      flex: 0 0 40%;
+      display: flex;
+      align-items: center;
+      background-image: url('australia1.jpg');
+      justify-content: center;
+      font-size: 4rem;
+      font-weight: bold;
+      color: #444;
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      width: 100%;
+      background-size: 100% 100%;
+
+    }
+
+    .gallery {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      margin-left:40px;
+      gap: 80px;
+      padding: 20px;
+      overflow-x: auto;
+      background-color: #f3f3f3;
+    }
+
+    .place {
+      border: 5px solid aqua; 
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+
+    .place img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .place-name {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .more {
+      margin-top: 5px;
+      color: blue;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+
+    .description {
+      display: none;
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+  </div>
+  <center><h1>Places to go</h1></center>
+  <div class="gallery">
+    <div class="place">
+      <img src="https://www.australia.com/content/australia/en_in/travel-inspiration/where-to-visit/jcr:content/mainParsys/imagewithcaption_278174699/LargeImageTile/largeImageSrc.adapt.740.medium.jpg" alt="Taj Mahal">
+      <div class="place-name">Syndey</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The Sydney Opera House is one of Australia’s most famous landmarks and a symbol of amazing design. Its sail-like shape blends perfectly with the stunning Sydney Harbour, making it a beautiful sight to see. 
+
+        Every year, the Opera House hosts over 1,500 performances, from opera to concerts, so there’s something for everyone to enjoy. Guided tours let you learn about the incredible story of Danish architect Jørn Utzon, who designed this UNESCO World Heritage site, and the challenges of building such an iconic structure.
+        
+        Outside, the Opera House’s forecourt offers breathtaking views of the Sydney Harbour Bridge and Circular Quay, especially at sunset when the whole area lights up in golden hues. </div>
+    </div>
+
+    <div class="place">
+      <img src="https://www.australia.com/content/australia/en_in/travel-inspiration/where-to-visit/jcr:content/mainParsys/imagewithcaption_703160967/LargeImageTile/largeImageSrc.adapt.740.medium.jpg" alt="Golden Temple">
+      <div class="place-name">Kangaroo Island</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Kangaroo Island, Australia's third-largest island, is known for its diverse landscapes, abundant wildlife, and thriving food and wine industry. Located off the coast of South Australia, it boasts dramatic coastlines, beaches, mountains, bushland, and even desert. The island is a haven for wildlife, including kangaroos, koalas, sea lions, and penguins, making it a popular destination for nature lovers.  </div>
+    </div>
+    <div class="place">
+      <img src="https://www.australia.com/content/australia/en_in/travel-inspiration/where-to-visit/jcr:content/mainParsys/imagewithcaption_95344474/LargeImageTile/largeImageSrc.adapt.740.medium.jpg" alt="India Gate">
+      <div class="place-name">Gold Coast</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The Gold Coast is a vibrant coastal city in Queensland, Australia, renowned for its stunning beaches, high-rise buildings, and surf culture. It's a popular tourist destination offering a mix of family-friendly attractions, outdoor activities, and a thriving nightlife scene. The city is known for its unique blend of natural beauty, modern amenities, and a lively atmosphere. </div>
+    </div>
+    <div class="place">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/1b/4d/b1/9d/photo4jpg.jpg?w=500&h=400&s=1" alt="kedarnath">
+        <div class="place-name">Royal Botanic Garden Sydney</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">The Royal Botanic Garden Sydney is a major botanical Garden located in the heart of Sydney, New South Wales, Australia. Opened in 1816, the garden is the oldest scientific institution in Australia and one of the most important historic botanical institutions in the world. </div>
+    </div>
+    <div class="place">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/09/33/d1/da/south-bank-parklands.jpg?w=500&h=-1&s=1" alt="Rishikesh">
+        <div class="place-name">South Bank Parklands</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">South Bank Parklands is Brisbane's premier lifestyle and cultural destination. Located on the southern banks of the Brisbane River, its 17 hectares of lush parklands, world-class eateries, stunning river views and hundreds of delightful events all year round make it the perfect place to relax and unwind.</div>
+    </div>
+    <div class="place">
+        <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/08/5e/31/a3/manly-beach.jpg?w=500&h=400&s=1" alt="Munar">
+        <div class="place-name">Manly Beach</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> Manly Beach, a famous Australian landmark, is a popular destination on the Northern Beaches of Sydney, known for its stunning coastline, world-class surfing, and vibrant atmosphere. The beach, named by Captain Arthur Phillip after the indigenous people, boasts a unique combination of wide ocean beaches and serene harbour coves. It's also a World Surfing Reserve and is recognized as the "birthplace of surfing in Australia". 
+        </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDescription(el) {
+    const desc = el.nextElementSibling;
+    if (desc.style.display === "none" || desc.style.display === "") {
+      desc.style.display = "block";
+      el.textContent = "Less";
+    } else {
+      desc.style.display = "none";
+      el.textContent = "More";
+    }
+  }
+</script>
+
+</body>
+</html>

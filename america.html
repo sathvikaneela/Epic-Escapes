@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore America</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .header {
+      flex: 0 0 40%;
+      display: flex;
+      align-items: center;
+      background-image: url('america.jpg');
+      justify-content: center;
+      font-size: 4rem;
+      font-weight: bold;
+      color: #444;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100% 100%;
+
+    }
+
+    .gallery {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      margin-left:40px;
+      gap: 80px;
+      padding: 20px;
+      overflow-x: auto;
+      background-color: #f3f3f3;
+    }
+
+    .place {
+      border: 5px solid aqua; 
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+
+    .place img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .place-name {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .more {
+      margin-top: 5px;
+      color: blue;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+
+    .description {
+      display: none;
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+  </div>
+  <center><h1>Places to go</h1></center>
+  <div class="gallery">
+    <div class="place">
+      <img src="https://www.holidify.com/images/bgImages/NEW-YORK-CITY.jpg" alt="NEW-YORK-CITY">
+      <div class="place-name">New-york-city</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">An iconic global centre that has inspired the world with its brilliant architecture, movies, and art. Also known as the Big Apple, New York is well-known for its magnificent skyscrapers, Broadway shows and beautiful landmarks, making it the perfect destination for travellers from all over. </div>
+    </div>
+
+    <div class="place">
+      <img src="https://www.holidify.com/images/bgImages/LAS-VEGAS.jpg">
+      <div class="place-name">Las Vegas</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Las Vegas - a place that brings neon signboards, iconic hotels and the legendary casinos to our minds. For the ultimate, no-limits entertainment trip, there is hardly any place in the world that comes close to Vegas. The city's bright skyline, the super luxury hotels and resorts are world famous</div>
+    </div>
+    <div class="place">
+      <img src="https://www.holidify.com/images/bgImages/CHICAGO.jpg" alt="India Gate">
+      <div class="place-name">Chicago</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Third largest city in the United States, Chicago is a metropolitan situated in the state Illinois. Beautified with the outlining freshwater Lake Michigan, the Windy City is known for its diverse and lively neighbourhoods.</div>
+    </div>
+    <div class="place">
+        <img src="https://www.holidify.com/images/bgImages/DALLAS.jpg" alt="kedarnath">
+        <div class="place-name">Dallas</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Thriving in the arts and culture department, Dallas is the new hipster hub with its many arts districts and museums. The city has a bitter brush-in with history by being the city where John F. Kennedy was assassinated in 1963 and the site is memorialized at the Dealey Plaza with the exact ... </div>
+    </div>
+    <div class="place">
+        <img src="https://www.holidify.com/images/bgImages/US-VIRGIN-ISLANDS.jpg" alt="Rishikesh">
+        <div class="place-name">US Virgin Islands</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">The US Virgin Islands or USVI, are a group of islands in the Caribbean. The islands are geographically part of the Virgin Islands archipelago and are located in the Leeward Islands of the Lesser Antilles. The USVI consist of the main islands of Saint Croix, Saint John, and Saint Thomas, and many oth...</div>
+    </div>
+    <div class="place">
+        <img src="https://www.holidify.com/images/bgImages/DENVER.jpg" alt="Munar">
+        <div class="place-name">Denver</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">The city which claims to be the birthplace of the legendary cheeseburger, Denver is a rapidly growing destination with 300 days of sunshine in a year. Sandwiched between the Rocky Mountains and the Great Plains, the city is home to breathtaking views. Getting around Denver is a hassle-free. 
+        </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDescription(el) {
+    const desc = el.nextElementSibling;
+    if (desc.style.display === "none" || desc.style.display === "") {
+      desc.style.display = "block";
+      el.textContent = "Less";
+    } else {
+      desc.style.display = "none";
+      el.textContent = "More";
+    }
+  }
+</script>
+
+</body>
+</html>

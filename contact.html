@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Boxes at Angles</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding:40px 80px;
+      min-height:100vh;
+      background-image: url("https://www.shutterstock.com/image-vector/contact-us-customer-support-hotline-600nw-2407847227.jpg");
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+    } 
+    h1 {
+        font-size: 3em;             
+        color: #fff;                
+        font-weight: 700;          
+        text-transform: uppercase;  
+        letter-spacing: 3px;        
+        text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.7); /* Depth and effect */
+        background: linear-gradient(45deg, #e67e8e, #d8cf9c); /* Gradient effect */
+        color: transparent;
+        background-clip: text;      
+        padding-bottom:10px;
+        margin-bottom:100px;
+        transition: transform 0.1s ease, color 0.1s ease;
+    }
+    h1:hover {
+      transform: scale(1.2); 
+      color: #ff6347; 
+}
+    .container {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      width: 80%;
+      max-width: 1000px;
+      gap:120px;
+      margin-left:350px;
+    }
+
+    .box {
+      width: 400px;
+      height: 500px;
+      background-color: #eeeeee;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #333;
+      text-align: center;
+      transition: transform 1s ease;
+    }
+    #box1 {
+      transform: rotateY(-20deg) rotateX(15deg);
+    }
+
+    #box2 {
+      transform: rotateY(-20deg) rotateX(15deg);
+    }
+
+    #box3 {
+      transform: rotateY(-20deg) rotateX(15deg);
+    }
+
+    h2 {
+      font-size: 1.5em;
+      margin-bottom: 20px;
+      color:rgb(250, 10, 10);
+    }
+
+    p {
+      font-size: 1.1em;
+      max-width: 80%;
+      margin-top: 20px;
+      color:rgb(16, 15, 15);
+    }
+
+    .box:hover {
+      transform: scale(1.05) rotateY(0deg) rotateX(0deg);
+    }
+  </style>
+</head>
+<body>
+  <h1>Contact</h1>
+  <div class="container">
+    <div class="box" id="box1">
+      <div>
+        <h2>GMail</h2>
+        <img src="https://img.freepik.com/premium-vector/google-icons-gmail-icons-editable-vector-illustration_981536-461.jpg?semt=ais_hybrid&w=740" width="200px" height="220px" padding="20px 40px" alt="Gmail">
+        <p>abcdefghi@123gmail.com</p>
+        <p>mnopqrst@234gmail.com</p>
+      </div>
+    </div>
+    <div class="box" id="box2">
+      <div>
+        <h2>Call</h2>
+        <img src="https://i.pinimg.com/564x/b3/ed/7f/b3ed7fca99a31bb732fc6073bac928b3.jpg" width="160px" height="200px" padding="20px 40px" alt="Call">
+        <p>contact no:1234567890</p>
+        <p>contact no:9876543021</p>
+      </div>
+    </div>
+    <div class="box" id="box3">
+      <div>
+        <h2>Proton Mail</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5S8H1WDLm8gPi2elfQRjImW5AFRCyurZO29YYxHPwCA&s&ec=72940544" width="180px" height="200px" padding="20px 40px" alt="Proton mail">
+        <p>asdfghjkl@proton.me</p>
+        <p>zxcvbnmpo@proton.me</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

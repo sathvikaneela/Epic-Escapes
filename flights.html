@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Best Flight Booking Sites</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .hidden-items {
+      display: none;
+    }
+
+    .item {
+      padding: 10px;
+      margin: 5px 0;
+      color: white;
+      border-radius: 5px;
+    }
+
+    .makemytrip { background-color: #131ae1; }
+    .skyscanner { background-color: #00a8e8; }
+    .googleflights { background-color: #e951d7; color: black; }
+    .kiwi { background-color: #34a853; }
+    .kayak { background-color: #ff6f00; }
+    .hopper { background-color: #ff69b4; }
+    .cheapoair { background-color: #4db6ac; }
+    .tripdotcom { background-color: #0077b6; }
+    .edreams { background-color: #512da8; }
+    .onetravel { background-color: #37474f; }
+    .priceline { background-color: #2196f3; }
+    .expedia { background-color: #dd0cc1; color: black; }
+    .tripadvisor { background-color: #4caf50; }
+    .booking { background-color: #1e3a8a; }
+    .momondo { background-color: #e91e63; }
+    .skiplagged { background-color: #12b2cb; }
+
+    .show-button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .button a {
+      color: white;
+      background-color: #333;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">BEST FLIGHT BOOKING<br>SITES</h1>
+
+    <div class="list">
+      <div class="column">
+        <div class="item makemytrip"><span>1</span> <a href="https://www.makemytrip.com" target="_blank">Make my trip</a></div>
+        <div class="item skyscanner"><span>2</span> <a href="https://www.skyscanner.co.in" target="_blank">Sky scanner</a></div>
+        <div class="item googleflights"><span>3</span> <a href="https://www.google.com/flights" target="_blank">Google Flights</a></div>
+      </div>
+      <div class="column">
+        <div class="item kiwi"><span>4</span> <a href="https://www.kiwi.com" target="_blank">Kiwi</a></div>
+        <div class="item kayak"><span>5</span> <a href="https://www.kayak.com" target="_blank">Kayak</a></div>
+        <div class="item hopper"><span>6</span> <a href="https://www.hopper.com" target="_blank">Hopper</a></div>
+      </div>
+    </div>
+
+    <!-- Show More Button -->
+    <div class="button">
+      <a href="#" id="showMoreBtn">FIND OUT MORE</a>
+    </div>
+
+    <!-- Hidden Additional Items -->
+    <div id="moreItems" class="list hidden-items">
+      <div class="column">
+        <div class="item cheapoair"><span>7</span> <a href="https://www.cheapoair.com" target="_blank">CheapOair</a></div>
+        <div class="item tripdotcom"><span>8</span> <a href="https://www.trip.com" target="_blank">Trip.com</a></div>
+        <div class="item edreams"><span>9</span> <a href="https://www.edreams.com" target="_blank">eDreams</a></div>
+        <div class="item onetravel"><span>10</span> <a href="https://www.onetravel.com" target="_blank">OneTravel</a></div>
+        <div class="item priceline"><span>11</span> <a href="https://www.priceline.com" target="_blank">Priceline</a></div>
+      </div>
+      <div class="column">
+        <div class="item expedia"><span>12</span> <a href="https://www.expedia.com" target="_blank">Expedia</a></div>
+        <div class="item tripadvisor"><span>13</span> <a href="https://www.tripadvisor.com/Flights" target="_blank">TripAdvisor</a></div>
+        <div class="item booking"><span>14</span> <a href="https://www.booking.com/flights" target="_blank">Booking.com</a></div>
+        <div class="item momondo"><span>15</span> <a href="https://www.momondo.com" target="_blank">Momondo</a></div>
+        <div class="item skiplagged"><span>16</span> <a href="https://www.skiplagged.com" target="_blank">Skiplagged</a></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    document.getElementById("showMoreBtn").addEventListener("click", function(e) {
+      e.preventDefault();
+      document.getElementById("moreItems").classList.remove("hidden-items");
+      this.style.display = "none"; // Hide the button after clicking
+    });
+  </script>
+</body>
+</html>

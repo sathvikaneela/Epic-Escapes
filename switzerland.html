@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore Switzerland</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .header {
+      flex: 0 0 40%;
+      display: flex;
+      align-items: center;
+      background-image: url('https://lh4.googleusercontent.com/proxy/evzZAfqyKpjVRVyNPn_o6X5tGYA8UwAr53iDiXP715YPDAiX6DNhuPiqOFgNChnMtbYk9S-15c3sxZ4vFMhMPJDbe7167b28');
+      justify-content: center;
+      font-size: 4rem;
+      font-weight: bold;
+      color: #444;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: 100% 100%;
+
+    }
+
+    .gallery {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      margin-left:40px;
+      gap: 80px;
+      padding: 20px;
+      overflow-x: auto;
+      background-color: #f3f3f3;
+    }
+
+    .place {
+      border: 5px solid aqua; 
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+
+    .place img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .place-name {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .more {
+      margin-top: 5px;
+      color: blue;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+
+    .description {
+      display: none;
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+  </div>
+  <center><h1>Places to go</h1></center>
+  <div class="gallery">
+    <div class="place">
+      <img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/15/33/f9/30/zurich.jpg?w=300&h=300&s=1" alt="NEW-YORK-CITY">
+      <div class="place-name">Zurich</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Zurich is the largest city in Switzerland, meaning there’s plenty to do and see.</div>
+    </div>
+
+    <div class="place">
+      <img src="https://hblimg.mmtcdn.com/content/hubble/img/Lucerne_Petersburg/mmt/activities/t_trp/m_Lucerne_2_l_222_332.jpg?im=Resize=(480,480)">
+      <div class="place-name">Lucerne</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">One of Switzerland's prettiest cities, Lucerne is a medieval Swiss town known for its beautiful cobalt lake, well-preserved architecture, iconic wooden bridge, 19th century chapels, fabulous Swiss views and delicious Alpine cheese.</div>
+    </div>
+    <div class="place">
+      <img src="https://hblimg.mmtcdn.com/content/hubble/img/Bulk_International/mmt/activities/t_trp/m_Geneva_3-min_l_667_1000.jpg?im=Resize=(480,480)" alt="India Gate">
+      <div class="place-name">Geneve</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The capital of Switzerland and a beautiful lakeside city, Geneva is home to many international organisations like the UN. It is known for having breathtaking natural beauty and a fun food, nightlife and culture vibe.</div>
+    </div>
+    <div class="place">
+        <img src="https://hblimg.mmtcdn.com/content/hubble/img/schengenvideoimg/mmt/activities/t_trp/m_Interlaken_10_l_632_1000.jpg?im=Resize=(480,480)" alt="kedarnath">
+        <div class="place-name">Interlaken</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Sitting pretty on a narrow valley between lake Thun and Lake Brienz, Interlaken is a popular Swiss resort town known for its picturesque views and adventure activities. </div>
+    </div>
+    <div class="place">
+        <img src="https://d2rdhxfof4qmbb.cloudfront.net/wp-content/uploads/20180629111939/Jungfrau.jpg" alt="Rishikesh">
+        <div class="place-name">Jungfrau</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">One of the best places to visit in Switzerland, Jungfrau has four towns namely Grindelwald, Murren, Lauterbrunnen, and Wengen. Situated in the Alps, the entire region was not very accessible in the past but now the railway networks and biking and walking paths have made travelling to Jungfrau easy</div>
+    </div>
+    <div class="place">
+        <img src="https://images.pickyourtrail.com/download_40_cff3c9edc4.jpg?auto=format&fit=crop&w=1200&q=75" alt="Munar">
+        <div class="place-name">Denver</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">https://images.pickyourtrail.com/download_40_cff3c9edc4.jpg?auto=format&fit=crop&w=1200&q=75 
+        </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDescription(el) {
+    const desc = el.nextElementSibling;
+    if (desc.style.display === "none" || desc.style.display === "") {
+      desc.style.display = "block";
+      el.textContent = "Less";
+    } else {
+      desc.style.display = "none";
+      el.textContent = "More";
+    }
+  }
+</script>
+
+</body>
+</html>

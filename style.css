@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url('https://www.pixeden.com/media/k2/galleries/220/003-wood-melamine-subttle-pattern-background-pat.jpg')
+  }
+  
+  .container {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 30px 20px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+  }
+  
+  .title {
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: bold;
+  }
+  
+  .title span {
+    display: block;
+    font-size: 32px;
+    color: #d32f2f;
+    margin: 10px 0;
+  }
+  
+  .list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  
+  .item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 18px;
+    border-radius: 50px;
+    font-weight: 600;
+    color: white;
+    text-align: left;
+    font-size: 16px;
+    text-decoration: none;
+  }
+  
+  .item span {
+    background-color: rgba(255,255,255,0.2);
+    padding: 5px 12px;
+    border-radius: 50%;
+    margin-right: 10px;
+    font-weight: bold;
+  }
+  
+  .item a {
+    color: white;
+    text-decoration: none;
+    flex-grow: 1;
+    padding-left: 10px;
+  }
+  
+  /* Colors based on your image */
+    .item:makemytrip { background-color: #ff6f61; }
+    .skyscanner { background-color: #00a8e8; }
+    .googleflights { background-color: #f4b400; color: black; }
+    .kiwi { background-color: #34a853; }
+    .kayak { background-color: #ff6f00; }
+    .hopper { background-color: #ff69b4; }
+    .cheapoair { background-color: #4db6ac; }
+    .tripdotcom { background-color: #0077b6; }
+    .edreams { background-color: #512da8; }
+    .onetravel { background-color: #37474f; }
+    .priceline { background-color: #2196f3; }
+    .expedia { background-color: #fdd835; color: black; }
+    .tripadvisor { background-color: #4caf50; }
+    .booking { background-color: #1e3a8a; }
+    .momondo { background-color: #e91e63; }
+    .skiplagged { background-color: #000000; }
+  
+  .button {
+    margin-top: 30px;
+  }
+  
+  .button a {
+    display: inline-block;
+    padding: 12px 25px;
+    font-weight: bold;
+    background: linear-gradient(to right, #ff4081, #f50057);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+ .column{
+    flex:1;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+  }
+  .column1{
+    flex:1;
+    display:flex;
+    flex-direction: column;
+    gap:10px;
+  }

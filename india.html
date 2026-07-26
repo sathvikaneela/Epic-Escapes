@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .header {
+      flex: 0 0 40%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 4rem;
+      font-weight: bold;
+      color: #444;
+      background-image: url('https://st4.depositphotos.com/1921043/23792/v/450/depositphotos_237920100-stock-illustration-welcome-india-city-skyline-color.jpg');
+      background-repeat: no-repeat;
+      background-size: cover;
+      background-position: center;
+      background-size: 100% 100%;
+
+    }
+
+    .gallery {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      margin-left:40px;
+      gap: 80px;
+      padding: 20px;
+      overflow-x: auto;
+      background-color: #f3f3f3;
+    }
+
+    .place {
+      border: 5px solid aqua; 
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+
+    .place img {
+      width: 100%;
+      border-radius: 8px;
+    }
+
+    .place-name {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .more {
+      margin-top: 5px;
+      color: blue;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+
+    .description {
+      display: none;
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+  </div>
+  <center><h1>Places to go</h1></center>
+  <div class="gallery">
+    <div class="place">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg" alt="Taj Mahal">
+      <div class="place-name">Taj Mahal</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The Taj Mahal is considered to be the greatest architectural achievement in the whole range of Indo-Islamic architecture. Its recognised architectonic beauty has a rhythmic combination of solids and voids, concave and convex and light shadow; such as arches and domes further increases the aesthetic aspect.</div>
+    </div>
+
+    <div class="place">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/1200px-The_Golden_Temple_of_Amrithsar_7.jpg" alt="Golden Temple">
+      <div class="place-name">Golden Temple</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The Golden Temple, also known as Sri Harmandir Sahib, is a prominent gurdwara (Sikh temple) located in Amritsar, Punjab, India. It is the holiest site in Sikhism and a symbol of spirituality, unity, and service. The temple is built around a sacred pool called Amrit Sarovar. </div>
+    </div>
+    <div class="place">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/India_Gate%2C_New_Delhi_at_Night.jpg" alt="India Gate">
+      <div class="place-name">India Gate</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">India Gate, monumental sandstone arch in New Delhi, dedicated to the troops of British India who died in wars fought between 1914 and 1919. India Gate, which is located at the eastern end of the Rajpath (formerly called the Kingsway), is about 138 feet (42 metres) in height.</div>
+    </div>
+    <div class="place">
+        <img src="https://www.daiwikhotels.com/wp-content/uploads/2024/07/KEDARNATH-2-1-1.jpg" alt="kedarnath">
+        <div class="place-name">Kedarnath</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Kedarnath is a special place for Hindus due to its spiritual significance as a Jyotirlinga, a temple in the Chota Char Dham circuit, and a Panch Kedar site. It's also known for its breathtaking Himalayan scenery and the legend that it was built by the Pandavas and later renovated by Adi Shankaracharya. </div>
+    </div>
+    <div class="place">
+        <img src="https://www.financialexpress.com/wp-content/uploads/2019/11/rishikesh660.jpg" alt="Rishikesh">
+        <div class="place-name">Rishikesh</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Rishikesh is famously known as the "Yoga Capital of the World" due to its numerous yoga centers, ashrams, and its spiritual significance as a birthplace of yoga practices. It's also a popular destination for adventure activities, particularly white water rafting on the Ganges River. Additionally, Rishikesh is a significant Hindu pilgrimage site, known for its temples like Neelkanth Mahadev Temple and the sacred Triveni Ghat. </div>
+    </div>
+    <div class="place">
+        <img src="https://content.r9cdn.net/rimg/dimg/a9/dd/d6b29241-city-44818-166a7453734.jpg?width=1200&height=630&xhint=1600&yhint=1049&crop=true" alt="Munar">
+        <div class="place-name">Munar</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> Munnar is renowned for its expansive tea plantations, picturesque landscapes, and the rare Neelakurinji flower, which blooms once every 12 years. It's also a popular hill station and summer resort, known for its natural beauty, wildlife, and adventure activities. Additionally, Munnar is famous for its spice gardens, particularly cardamom, and for being a commercial center for tea and coffee. 
+        </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDescription(el) {
+    const desc = el.nextElementSibling;
+    if (desc.style.display === "none" || desc.style.display === "") {
+      desc.style.display = "block";
+      el.textContent = "Less";
+    } else {
+      desc.style.display = "none";
+      el.textContent = "More";
+    }
+  }
+</script>
+
+</body>
+</html>

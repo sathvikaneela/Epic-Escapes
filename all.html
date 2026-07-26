@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .header {
+      flex: 0 0 20%;
+      display: flex;
+      background-color:lavenderblush;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      font-weight: bold;
+      color: #444;
+     
+    }
+
+    .gallery {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      
+      gap: 80px;
+      padding: 50px;
+      overflow-x: auto;
+      background-color:rgb(203, 206, 209)
+    }
+
+    .place {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+
+    .place img {
+      width: 280px;
+      height:220px;
+      margin: 30px ;
+      border-radius: 15px;
+    }
+
+    .place-name {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .more {
+      margin-top: 5px;
+      color: blue;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+
+    .description {
+      display: none;
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+    }
+    .navbar {
+  flex: 0 0 4%;
+  background-color:rosybrown;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fbf2f2;
+  border-bottom: 1px solid #ccc;
+}
+
+.nav-option {
+  cursor: pointer;
+  padding: 5px 5px;
+  border-radius: 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-option:hover {
+  background-color: #c4aed7;
+  color: white;
+}
+a{
+  text-decoration: none;
+}
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">Destinations to inspire Adventure</div>
+  <div class="navbar">
+    <div class="nav-option"><a href="all.html"> All</a></div>
+    <div class="nav-option"><a href="friends.html"> Friends</a></div>
+    <div class="nav-option"><a href="family.html"> Family</a></div>
+    <div class="nav-option"><a href="solo.html"> Solo</a></div>
+  </div>
+
+  <div class="gallery">
+    <div class="place">
+      <img src="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_auto/www.discoverafrica.com/wp-content/uploads/2018/11/solo-travel-in-Uganda-1920x1080.jpg" alt="Uganda">
+      <div class="place-name">Uganda</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Uganda is a great destination for solo travel, offering a unique blend of adventure and cultural experiences. The country's diverse landscape, from volcanic mountains to lakes, allows for a variety of activities, including gorilla and chimpanzee trekking, safaris, and white-water rafting. Uganda also provides opportunities to connect with local communities and learn about their rich culture. 
+      </div>
+    </div>
+    <div class="place">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg" alt="Taj Mahal">
+      <div class="place-name">Taj Mahal</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The Taj Mahal is considered to be the greatest architectural achievement in the whole range of Indo-Islamic architecture. Its recognised architectonic beauty has a rhythmic combination of solids and voids, concave and convex and light shadow; such as arches and domes further increases the aesthetic aspect.</div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeJlFB8JKGzEH13FJy9qk5jCPzOYLTqvPxYw&s" alt="Mykonos">
+      <div class="place-name">Mykonos</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> Mykonos is an island in the Cyclades group in the Aegean Sea. It's popularly known for its summer party atmosphere. Beaches such as Paradise and Super Paradise have bars that blare thumping music. Massive dance clubs attract world-renowned DJs and typically stay open well past dawn. Iconic landmarks include a row of 16th-century windmills, which sit on a hill above Mykonos town. </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi_S977rn7Nm3BODCSvWyQO4UWrtLi-FAwPCe9TffMLw&s&ec=72940544" alt="Mangroves">
+      <div class="place-name">Mangroves</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Thailand has significant mangrove forests, particularly along the Gulf of Thailand and the Andaman Sea shores, with 24 provinces having these ecosystems. These mangroves are crucial for biodiversity, food security, and carbon storage, with some areas like the Ranong Biosphere Reserve being home to the largest mangrove ecosystem in Thailand. The Chao Phraya Delta also boasts a considerable mangrove forest family. </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8WCrV8PNXqn91jhtmH0jscNlad5-4tEvfw&s" alt="Kyoto">
+      <div class="place-name">Kyoto</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Kyoto, officially Kyoto City is the capital city of Kyoto Prefecture in the Kansai region of Japan's largest and most populous island of Honshu. As of 2020, the city had a population of 1.46 million, making it the ninth-most populous city in Japan.It was the capital of Japan for over a millennium, resulting in a wealth of preserved temples, shrines, and gardens.  </div>
+    </div>
+    <div class="place">
+      <img src="https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/akyqqtoylpgcgcdvq0so" alt="Hawaii">
+      <div class="place-name">Hawaii</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Hawaii is an island state of the United States, in the Pacific Ocean about 2,000 miles (3,200 km) southwest of the U.S. mainland. One of the two non-contiguous U.S. states (along with Alaska), it is the only state not on the North American mainland, the only state that is an archipelago, and the only state in the tropics.</div>
+    </div>
+    <div class="place">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmzpKbku00iRDArX3d1Ml-XUV7Fl8oWkgj6Q&s" alt="San Francisco">
+        <div class="place-name">San Francisco</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> San Francisco officially the City and County of San Francisco, is a commercial, financial, and cultural center within Northern California, United States. With a population of 827,526 residents as of 2024San Francisco is the fourth-most populous city in California and the 17th-most populous in the U.S. </div>
+      </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB9xOftVZ3KehItfbbnzQfglkq_f1BADcT6Q&s" alt="Kuala Lumpur">
+      <div class="place-name">Kuala Lumpur</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Kuala Lumpur was ranked the 6th most-visited city in the world on the Mastercard Destination Cities Index in 2019.[12] The city houses three of the world's ten largest shopping malls.[13] Kuala Lumpur ranks 70th in the world and the second in Southeast Asia after Singapore </div>
+    </div>
+    <div class="place">
+      <img src="https://content.r9cdn.net/rimg/dimg/a9/dd/d6b29241-city-44818-166a7453734.jpg?width=1200&height=630&xhint=1600&yhint=1049&crop=true" alt="Munar">
+      <div class="place-name">Munar</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> Munnar is renowned for its expansive tea plantations, picturesque landscapes, and the rare Neelakurinji flower, which blooms once every 12 years. It's also a popular hill station and summer resort, known for its natural beauty, wildlife, and adventure activities. Additionally, Munnar is famous for its spice gardens, particularly cardamom, and for being a commercial center for tea and coffee. 
+      </div>
+  </div>
+    <div class="place">
+        <img src="https://secretescapes-web.imgix.net/hotels/5369/06157672_6e5e_4934_a86b_e28cf0a3b25c.jpg?w=$width&h=$height&fit=crop&crop=entropy&auto=format,compress" alt="koh Samui">
+        <div class="place-name">Koh Samui</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Koh Samui, Thailand's second largest island, has retained its charming sensibility. Spending time in Bophut is a wonderful way to soak up local culture; the beachy village restaurants and pubs are perfect spots to experience the sunset. There aren’t many other places where you can bask in the camp of a cabaret show  </div>
+    </div>
+    <div class="place">
+      <img src="https://s7ap1.scene7.com/is/image/incredibleindia/2-lamayuru-or-yuru-monastery-kargil-j_k-city-hero?qlt=82&ts=1726667854003" alt="Ladakh">
+      <div class="place-name">Ladhak</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Ladakh is special for its unique high-altitude desert landscape, dramatic mountain scenery, and rich cultural heritage. It's known as a land of high mountain passes, boasting the world's highest motorable roads and breathtaking views. Ladakh also attracts adventure enthusiasts with its diverse outdoor activities like trekking, mountaineering, and river rafting. 
+      </div>
+  </div>
+    <div class="place">
+      <img src="https://www.agoda.com/wp-content/uploads/2024/01/Featured-image-Sydney-1244x700.jpg" alt="sydney">
+      <div class="place-name">Sydney</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Sydney is most famous for: Sydney Harbour Bridge. Sydney Opera House. Amazing zoos (Taronga & Sydney Zoo) -Iconic Beaches (Bondi, Coogee, Manly to name a few)</div>
+  </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDW0NEwHoZWZ3GcUEYXjsfpNntwjYyWloW1g&s" alt="Bali">
+      <div class="place-name">Bali</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> Bali is a province of Indonesia and the westernmost of the Lesser Sunda Islands. East of Java and west of Lombok, the province includes the island of Bali and a few smaller offshore islands, notably Nusa Penida, Nusa Lembongan, and Nusa Ceningan to the southeast.Bali is a province of Indonesia and the westernmost of the Lesser Sunda Islands.  </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6vblmiROgQpY6vX3l1YdvMdpaWOJaMWmOQw&s" alt="paris">
+        <div class="place-name">Paris</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Paris, France's capital, is a major European city and a global center for art, fashion, gastronomy and culture. Its 19th-century cityscape is crisscrossed by wide boulevards and the River Seine.the city is known for its cafe culture and designer boutiques along the Rue du Faubourg Saint-Honoré. </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9r3SRfUet6G9jLYckJvxIkDB3ZmwFhKk2zQ&s" alt="New York">
+      <div class="place-name">New York</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean. At its core is Manhattan, a densely populated borough thats among the worlds major commercial, financial and cultural centers. Its iconic sites include skyscrapers such as the Empire State Building and sprawling Central Park. Broadway theater is staged in neon-lit Times Square. </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK818mq8NSn5ryd4lJWBy4Xrbmf2SmeIimyQ&s" alt="Lake Garda">
+        <div class="place-name">Lake Garda</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Lake Garda is the largest lake in Italy. It is a popular holiday location in northern Italy, between Brescia and Milan to the west, and Verona and Venice to the east. The lake cuts into the edge of the Italian Alps, particularly the Alpine sub-ranges of the Garda Mountains and the Brenta Group.  
+        </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9vYXtvLsXMVqr_ZB813hPr2OWpBr2tlBSJw&s" alt="Dubai">
+        <div class="place-name">Dubai</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> Dubai is a city and emirate in the United Arab Emirates known for luxury shopping, ultramodern architecture and a lively nightlife scene. Burj Khalifa, an 830m-tall tower, dominates the skyscraper-filled skyline. At its foot lies Dubai Fountain, with jets and lights choreographed to music.The Palm, a resort with water and marine-animal parks.  
+        </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA8znS05R9gEdA-eLBOscuS3C_ph1DBSG0lnwuBBioew&s&ec=72940544" alt="Ireland">
+      <div class="place-name">Ireland</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">
+      </div>
+    </div>
+    <div class="place">
+      <img src="https://www.celebritycruises.com/blog/content/uploads/2022/06/best-places-to-travel-with-friends-costa-rica-punta-uva-1024x575.jpg" alt="Costa Rica">
+      <div class="place-name">Costa Rica</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> costa rica neatly sandwiched between Panama and Nicaragua, with the Pacific Ocean to the west and the Caribbean Sea to the east—offers an abundance of arresting sights. This Central America hotspot ranks among the best places to travel with friends for its heavenly mix of tropical beaches, tangled rainforests, adventure sports, and wildlife. </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnqkflZxHcQQFAnDMsu8NbTAKCbH871mfneA&s" alt="spain">
+        <div class="place-name">Spain</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> Spain, a country on Europe’s Iberian Peninsula, includes 17 autonomous regions with diverse geography and cultures. Capital city Madrid is home to the Royal Palace and Prado museum, housing works by European masters. Segovia has a medieval castle (the Alcázar) and an intact Roman aqueduct. 
+        </div>
+    </div>
+    <div class="place">
+      <img src="https://www.celebritycruises.com/blog/content/uploads/2022/06/best-places-to-travel-with-friends-reykjavik-iceland-blue-lagoon-1024x684.jpg" alt="Blue Lagoon">
+      <div class="place-name">Blue Lagoon</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> There are many reasons to love Iceland. One of them is that it’s one of the best places to go on vacation with friends. The shared experiences Iceland offers—from exploring glaciers and trekking across volcanic landscapes to spotting whales and puffins in the wild—are magical.
+      </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTfFGtSy8TgwwlHdO4I-5V9VEcZZVGesQ7EQ&s" alt="Mexico">
+        <div class="place-name">Mexico</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Mexico, officially the United Mexican States, is a country in North America. It borders the United States to the north, and Guatemala and Belize to the southeast; while having maritime boundaries with the Pacific Ocean to the west, the Caribbean Sea to the southeast, and the Gulf of Mexico to the east.   
+        </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa4DbpeIsMm5wZ0ZJuqYFqhHRVT5pq40qmvE46fkaoIA&s&ec=72940544" alt="Lost City">
+      <div class="place-name">Lost City</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The Lost City, or Ciudad Perdida in Spanish, is an ancient Tairona city located in the Sierra Nevada de Santa Marta mountains of Colombia. It was built around 800 AD and predates Machu Picchu by about 650 years. The city was rediscovered in the 1970s after being lost to the jungle for centuries. </div>
+    </div>
+    <div class="place">
+      <img src="https://www.celebritycruises.com/blog/content/uploads/2022/06/places-to-travel-with-friends-kotor-montenegro-1024x684.jpg" alt="Kotor">
+      <div class="place-name">Kotor</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Montenegro’s Adriatic coast is studded with dreamy towns set against even dreamier backdrops. But the Bay of Kotor is convincingly the country’s crown jewel, making it one of the Mediterranean’s best places to visit with friends.Rent a few two-seater kayaks and paddle around the calm cyan waters  </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ6LDQyuFzyWcB85J0orj3ItTNIONiqLLO8x0UEHj5Xg&s&ec=72940544" alt="Goa">
+      <div class="place-name">Goa</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> Goa is special due to its unique blend of vibrant culture, stunning beaches, Portuguese colonial heritage, and diverse attractions. It's a popular destination for both relaxation and adventure, offering everything from water sports and wildlife sanctuaries to historic forts and lively nightlife. Goa is often referred to as "India's pocket-sized paradise" due to its compact size and diverse offerings. </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgzMaIbLqvKTkCT2gRfvLoGF1dUFBiPIwV0GM52Ynb0w&s&ec=72940544" alt="Manali">
+      <div class="place-name">Manali</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Manali is a popular destination for its blend of natural beauty, adventure activities, and cultural experiences. It's known for stunning mountain views, particularly around Solang Valley and Rohtang Pass, which is a gateway to the higher regions of the Himalayas. Manali is also a hub for adventure sports like skiing, paragliding, and rafting. Additionally, it's a popular spot for spiritual retreats and offers a chance to experience Tibetan culture and local traditions. 
+      </div>
+    </div>
+    <div class="place">
+      <img src="https://www.celebritycruises.com/blog/content/uploads/2022/06/best-places-to-travel-with-friends-bathsheba-beach-barbados-1024x682.jpg" alt="Bathsheba Beech">
+      <div class="place-name">Bathsheba Beech</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> On the edge of the Caribbean, Barbados’ eastern seaboard is known for its wild Atlantic-pounded coastline. The island’s west coast is often referred to as the Platinum Coast for its calmer, clear water, pale gold beaches, and luxury condos and hotels.You and your friends could experience both sides of this beautiful island, even during a short stay.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDescription(el) {
+    const desc = el.nextElementSibling;
+    if (desc.style.display === "none" || desc.style.display === "") {
+      desc.style.display = "block";
+      el.textContent = "Less";
+    } else {
+      desc.style.display = "none";
+      el.textContent = "More";
+    }
+  }
+</script>
+
+</body>
+</html>

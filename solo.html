@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .header {
+      flex: 0 0 20%;
+      display: flex;
+      background-color:lavenderblush;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      font-weight: bold;
+      color: #444;
+      
+    }
+
+    .gallery {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 80px;
+      padding: 50px;
+      overflow-x: auto;
+      background-color:rgb(203,206,209);
+    }
+
+    .place {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+
+    .place img {
+      width:280px;
+      height:220px;
+      margin:30px;
+      border-radius: 15px;
+    }
+
+    .place-name {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .more {
+      margin-top: 5px;
+      color: blue;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+
+    .description {
+      display: none;
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+    }
+    .navbar {
+  flex: 0 0 4%;
+  background-color:rosybrown;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #fbf2f2;
+  border-bottom: 1px solid #ccc;
+}
+
+.nav-option {
+  cursor: pointer;
+  padding: 5px 5px;
+  border-radius: 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-option:hover {
+  background-color: #c4aed7;
+  color: white;
+}
+a{
+  text-decoration: none;
+}
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">Destinations to inspire Adventure</div>
+  <div class="navbar">
+    <div class="nav-option"><a href="all.html"> All</a></div>
+    <div class="nav-option"><a href="friends.html"> Friends</a></div>
+    <div class="nav-option"><a href="family.html"> Family</a></div>
+    <div class="nav-option"><a href="solo.html"> Solo</a></div>
+  </div>
+
+  <div class="gallery">
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRa4DbpeIsMm5wZ0ZJuqYFqhHRVT5pq40qmvE46fkaoIA&s&ec=72940544" alt="Lost City">
+      <div class="place-name">Lost City</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The Lost City, or Ciudad Perdida in Spanish, is an ancient Tairona city located in the Sierra Nevada de Santa Marta mountains of Colombia. It was built around 800 AD and predates Machu Picchu by about 650 years. The city was rediscovered in the 1970s after being lost to the jungle for centuries. </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi_S977rn7Nm3BODCSvWyQO4UWrtLi-FAwPCe9TffMLw&s&ec=72940544" alt="Mangroves">
+      <div class="place-name">Mangroves</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Thailand has significant mangrove forests, particularly along the Gulf of Thailand and the Andaman Sea shores, with 24 provinces having these ecosystems. These mangroves are crucial for biodiversity, food security, and carbon storage, with some areas like the Ranong Biosphere Reserve being home to the largest mangrove ecosystem in Thailand. The Chao Phraya Delta also boasts a considerable mangrove forest family. </div>
+    </div>
+    <div class="place">
+      <img src="https://res.cloudinary.com/worldpackers/image/upload/c_limit,f_auto,q_auto,w_1140/akyqqtoylpgcgcdvq0so" alt="Hawaii">
+      <div class="place-name">Hawaii</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Hawaii is an island state of the United States, in the Pacific Ocean about 2,000 miles (3,200 km) southwest of the U.S. mainland. One of the two non-contiguous U.S. states (along with Alaska), it is the only state not on the North American mainland, the only state that is an archipelago, and the only state in the tropics.</div>
+    </div>
+    <div class="place">
+        <img src="https://www.agoda.com/wp-content/uploads/2024/01/Featured-image-Sydney-1244x700.jpg" alt="sydney">
+        <div class="place-name">Sydney</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Sydney is most famous for: Sydney Harbour Bridge. Sydney Opera House. Amazing zoos (Taronga & Sydney Zoo) -Iconic Beaches (Bondi, Coogee, Manly to name a few)</div>
+    </div>
+    <div class="place">
+        <img src="https://s7ap1.scene7.com/is/image/incredibleindia/2-lamayuru-or-yuru-monastery-kargil-j_k-city-hero?qlt=82&ts=1726667854003" alt="Ladakh">
+        <div class="place-name">Ladhak</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Ladakh is special for its unique high-altitude desert landscape, dramatic mountain scenery, and rich cultural heritage. It's known as a land of high mountain passes, boasting the world's highest motorable roads and breathtaking views. Ladakh also attracts adventure enthusiasts with its diverse outdoor activities like trekking, mountaineering, and river rafting. 
+        </div>
+    </div>
+    <div class="place">
+        <img src="https://content.r9cdn.net/rimg/dimg/a9/dd/d6b29241-city-44818-166a7453734.jpg?width=1200&height=630&xhint=1600&yhint=1049&crop=true" alt="Munar">
+        <div class="place-name">Munar</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> Munnar is renowned for its expansive tea plantations, picturesque landscapes, and the rare Neelakurinji flower, which blooms once every 12 years. It's also a popular hill station and summer resort, known for its natural beauty, wildlife, and adventure activities. Additionally, Munnar is famous for its spice gardens, particularly cardamom, and for being a commercial center for tea and coffee. 
+        </div>
+    </div>
+    <div class="place">
+      <img src="https://cdn.shortpixel.ai/spai/q_glossy+ret_img+to_auto/www.discoverafrica.com/wp-content/uploads/2018/11/solo-travel-in-Uganda-1920x1080.jpg" alt="Uganda">
+      <div class="place-name">Uganda</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Uganda is a great destination for solo travel, offering a unique blend of adventure and cultural experiences. The country's diverse landscape, from volcanic mountains to lakes, allows for a variety of activities, including gorilla and chimpanzee trekking, safaris, and white-water rafting. Uganda also provides opportunities to connect with local communities and learn about their rich culture. 
+      </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRA8znS05R9gEdA-eLBOscuS3C_ph1DBSG0lnwuBBioew&s&ec=72940544" alt="Ireland">
+      <div class="place-name">Ireland</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">
+      </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgzMaIbLqvKTkCT2gRfvLoGF1dUFBiPIwV0GM52Ynb0w&s&ec=72940544" alt="Manali">
+      <div class="place-name">Manali</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Manali is a popular destination for its blend of natural beauty, adventure activities, and cultural experiences. It's known for stunning mountain views, particularly around Solang Valley and Rohtang Pass, which is a gateway to the higher regions of the Himalayas. Manali is also a hub for adventure sports like skiing, paragliding, and rafting. Additionally, it's a popular spot for spiritual retreats and offers a chance to experience Tibetan culture and local traditions. 
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDescription(el) {
+    const desc = el.nextElementSibling;
+    if (desc.style.display === "none" || desc.style.display === "") {
+      desc.style.display = "block";
+      el.textContent = "Less";
+    } else {
+      desc.style.display = "none";
+      el.textContent = "More";
+    }
+  }
+</script>
+
+</body>
+</html>

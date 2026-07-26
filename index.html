@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Ratings</title>
+    <style>
+        .review { border: 1px solid #ccc; padding: 10px; margin: 10px; }
+        .rating { color: gold; }
+    </style>
+</head>
+<body>
+    <h1>Submit a Review</h1>
+    <form id="reviewForm">
+        <input type="text" name="username" placeholder="Your Name" required><br>
+        <select name="rating" required>
+            <option value="">Rating</option>
+            <option value="1">★☆☆☆☆</option>
+            <option value="2">★★☆☆☆</option>
+            <option value="3">★★★☆☆</option>
+            <option value="4">★★★★☆</option>
+            <option value="5">★★★★★</option>
+        </select><br>
+        <textarea name="comment" placeholder="Your comment..." required></textarea><br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>Reviews</h2>
+    <div id="reviews"></div>
+
+    <script>
+        document.getElementById('reviewForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const formData = new FormData(this);
+            const data = {
+                username: formData.get('username'),
+                rating: formData.get('rating'),
+                comment: formData.get('comment')
+            };
+
+            fetch('/submit', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+            })
+            .then(res => res.text())
+            .then(msg => {
+                alert(msg);
+                this.reset();
+                loadReviews();
+            });
+        });
+
+        function loadReviews() {
+            fetch('/reviews')
+                .then(res => res.json())
+                .then(data => {
+                    const container = document.getElementById('reviews');
+                    container.innerHTML = '';
+                    data.forEach(r => {
+                        container.innerHTML += `
+                            <div class="review">
+                                <strong>${r.username}</strong><br>
+                                <span class="rating">${'★'.repeat(r.rating)}${'☆'.repeat(5 - r.rating)}</span>
+                                <p>${r.comment}</p>
+                            </div>
+                        `;
+                    });
+                });
+        }
+
+        loadReviews();
+    </script>
+</body>
+</html>

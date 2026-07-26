@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .header {
+      flex: 0 0 20%;
+      display: flex;
+      background-color:lavenderblush;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      font-weight: bold;
+      color: #444;
+      text-decoration: none;
+    }
+
+    .gallery {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      
+      gap: 80px;
+      padding: 50px;
+      overflow-x: auto;
+      background-color:rgb(203, 206, 209)
+    }
+
+    .place {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+
+    .place img {
+      width: 280px;
+      height:220px;
+      margin: 30px ;
+      border-radius: 15px;
+    }
+
+    .place-name {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .more {
+      margin-top: 5px;
+      color: blue;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+
+    .description {
+      display: none;
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+    }
+    .navbar {
+  flex: 0 0 4%;
+  background-color:rosybrown;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fbf2f2;
+  border-bottom: 1px solid #ccc;
+  text-decoration: none;
+}
+
+.nav-option {
+  cursor: pointer;
+  padding: 5px 5px;
+  border-radius: 10px;
+  transition: background-color 0.3s, color 0.3s;
+  text-decoration: none;
+}
+
+.nav-option:hover {
+  background-color: #c4aed7;
+  color: white;
+}
+a{
+  text-decoration: none;
+}
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">Destinations to inspire Adventure</div>
+  <div class="navbar">
+    <div class="nav-option"><a href="all.html"> All</a></div>
+    <div class="nav-option"><a href="friends.html"> Friends</a></div>
+    <div class="nav-option"><a href="family.html"> Family</a></div>
+    <div class="nav-option"><a href="solo.html"> Solo</a></div>
+  </div>
+
+  <div class="gallery">
+    <div class="place">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg" alt="Taj Mahal">
+      <div class="place-name">Taj Mahal</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">The Taj Mahal is considered to be the greatest architectural achievement in the whole range of Indo-Islamic architecture. Its recognised architectonic beauty has a rhythmic combination of solids and voids, concave and convex and light shadow; such as arches and domes further increases the aesthetic aspect.</div>
+    </div>
+
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ8WCrV8PNXqn91jhtmH0jscNlad5-4tEvfw&s" alt="Kyoto">
+      <div class="place-name">Kyoto</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Kyoto, officially Kyoto City is the capital city of Kyoto Prefecture in the Kansai region of Japan's largest and most populous island of Honshu. As of 2020, the city had a population of 1.46 million, making it the ninth-most populous city in Japan.It was the capital of Japan for over a millennium, resulting in a wealth of preserved temples, shrines, and gardens.  </div>
+    </div>
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSB9xOftVZ3KehItfbbnzQfglkq_f1BADcT6Q&s" alt="Kuala Lumpur">
+      <div class="place-name">Kuala Lumpur</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Kuala Lumpur was ranked the 6th most-visited city in the world on the Mastercard Destination Cities Index in 2019.[12] The city houses three of the world's ten largest shopping malls.[13] Kuala Lumpur ranks 70th in the world and the second in Southeast Asia after Singapore </div>
+    </div>
+    <div class="place">
+        <img src="https://secretescapes-web.imgix.net/hotels/5369/06157672_6e5e_4934_a86b_e28cf0a3b25c.jpg?w=$width&h=$height&fit=crop&crop=entropy&auto=format,compress" alt="koh Samui">
+        <div class="place-name">Koh Samui</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Koh Samui, Thailand's second largest island, has retained its charming sensibility. Spending time in Bophut is a wonderful way to soak up local culture; the beachy village restaurants and pubs are perfect spots to experience the sunset. There aren’t many other places where you can bask in the camp of a cabaret show  </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS6vblmiROgQpY6vX3l1YdvMdpaWOJaMWmOQw&s" alt="paris">
+        <div class="place-name">Paris</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Paris, France's capital, is a major European city and a global center for art, fashion, gastronomy and culture. Its 19th-century cityscape is crisscrossed by wide boulevards and the River Seine.the city is known for its cafe culture and designer boutiques along the Rue du Faubourg Saint-Honoré. </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK818mq8NSn5ryd4lJWBy4Xrbmf2SmeIimyQ&s" alt="Lake Garda">
+        <div class="place-name">Lake Garda</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Lake Garda is the largest lake in Italy. It is a popular holiday location in northern Italy, between Brescia and Milan to the west, and Verona and Venice to the east. The lake cuts into the edge of the Italian Alps, particularly the Alpine sub-ranges of the Garda Mountains and the Brenta Group.  
+        </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9vYXtvLsXMVqr_ZB813hPr2OWpBr2tlBSJw&s" alt="Dubai">
+        <div class="place-name">Dubai</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> Dubai is a city and emirate in the United Arab Emirates known for luxury shopping, ultramodern architecture and a lively nightlife scene. Burj Khalifa, an 830m-tall tower, dominates the skyscraper-filled skyline. At its foot lies Dubai Fountain, with jets and lights choreographed to music.The Palm, a resort with water and marine-animal parks.  
+        </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnqkflZxHcQQFAnDMsu8NbTAKCbH871mfneA&s" alt="spain">
+        <div class="place-name">Spain</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> Spain, a country on Europe’s Iberian Peninsula, includes 17 autonomous regions with diverse geography and cultures. Capital city Madrid is home to the Royal Palace and Prado museum, housing works by European masters. Segovia has a medieval castle (the Alcázar) and an intact Roman aqueduct. 
+        </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTfFGtSy8TgwwlHdO4I-5V9VEcZZVGesQ7EQ&s" alt="Mexico">
+        <div class="place-name">Mexico</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Mexico, officially the United Mexican States, is a country in North America. It borders the United States to the north, and Guatemala and Belize to the southeast; while having maritime boundaries with the Pacific Ocean to the west, the Caribbean Sea to the southeast, and the Gulf of Mexico to the east.   
+        </div>
+    </div>
+  </div>
+</div>
+
+<script>
+  function toggleDescription(el) {
+    const desc = el.nextElementSibling;
+    if (desc.style.display === "none" || desc.style.display === "") {
+      desc.style.display = "block";
+      el.textContent = "Less";
+    } else {
+      desc.style.display = "none";
+      el.textContent = "More";
+    }
+  }
+</script>
+
+</body>
+</html>

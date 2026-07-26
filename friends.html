@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Explore India</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      height: 100vh;
+    }
+
+    .header {
+      flex: 0 0 20%;
+      display: flex;
+      background-color:lavenderblush;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      font-weight: bold;
+      color: #444;
+     
+    }
+
+    .gallery {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      
+      gap: 80px;
+      padding: 50px;
+      overflow-x: auto;
+      background-color:rgb(203, 206, 209)
+    }
+
+    .place {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 10px;
+    }
+
+    .place img {
+      width: 280px;
+      height:220px;
+      margin: 30px ;
+      border-radius: 15px;
+    }
+
+    .place-name {
+      margin-top: 10px;
+      font-weight: bold;
+    }
+
+    .more {
+      margin-top: 5px;
+      color: blue;
+      cursor: pointer;
+      text-decoration: underline;
+      font-size: 1rem;
+    }
+
+    .description {
+      display: none;
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #333;
+    }
+    .navbar {
+  flex: 0 0 4%;
+  background-color:rosybrown;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #fbf2f2;
+  border-bottom: 1px solid #ccc;
+}
+
+.nav-option {
+  cursor: pointer;
+  padding: 5px 5px;
+  border-radius: 10px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.nav-option:hover {
+  background-color: #c4aed7;
+  color: white;
+}
+a{
+  text-decoration: none;
+}
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <div class="header">Destinations to inspire Adventure</div>
+  <div class="navbar">
+    <div class="nav-option"><a href="all.html"> All</a></div>
+    <div class="nav-option"><a href="friends.html"> Friends</a></div>
+    <div class="nav-option"><a href="family.html"> Family</a></div>
+    <div class="nav-option"><a href="solo.html"> Solo</a></div>
+  </div>
+
+  <div class="gallery">
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCVoMdfsEqOVv8TKu3rlsDQ--FPJR-x0zchg&s" alt="Goa">
+      <div class="place-name">Goa</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description">Goa is a state in western India with coastlines stretching along the Arabian Sea. Its long history as a Portuguese colony prior to 1961 is evident in its preserved 17th-century churches and the area’s tropical spice plantations. Goa is also known for its beaches, ranging from popular stretches at Baga and Palolem to those in laid-back fishing villages such as Agonda. </div>
+    </div>
+
+    <div class="place">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDW0NEwHoZWZ3GcUEYXjsfpNntwjYyWloW1g&s" alt="Bali">
+      <div class="place-name">Bali</div>
+      <div class="more" onclick="toggleDescription(this)">More</div>
+      <div class="description"> Bali is a province of Indonesia and the westernmost of the Lesser Sunda Islands. East of Java and west of Lombok, the province includes the island of Bali and a few smaller offshore islands, notably Nusa Penida, Nusa Lembongan, and Nusa Ceningan to the southeast.Bali is a province of Indonesia and the westernmost of the Lesser Sunda Islands.  </div>
+    </div>
+    <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSeJlFB8JKGzEH13FJy9qk5jCPzOYLTqvPxYw&s" alt="Mykonos">
+        <div class="place-name">Mykonos</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> Mykonos is an island in the Cyclades group in the Aegean Sea. It's popularly known for its summer party atmosphere. Beaches such as Paradise and Super Paradise have bars that blare thumping music. Massive dance clubs attract world-renowned DJs and typically stay open well past dawn. Iconic landmarks include a row of 16th-century windmills, which sit on a hill above Mykonos town. </div>
+      </div>
+      <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmzpKbku00iRDArX3d1Ml-XUV7Fl8oWkgj6Q&s" alt="San Francisco">
+        <div class="place-name">San Francisco</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> San Francisco officially the City and County of San Francisco, is a commercial, financial, and cultural center within Northern California, United States. With a population of 827,526 residents as of 2024San Francisco is the fourth-most populous city in California and the 17th-most populous in the U.S. </div>
+      </div>
+      <div class="place">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9r3SRfUet6G9jLYckJvxIkDB3ZmwFhKk2zQ&s" alt="New York">
+        <div class="place-name">New York</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> New York City comprises 5 boroughs sitting where the Hudson River meets the Atlantic Ocean. At its core is Manhattan, a densely populated borough thats among the worlds major commercial, financial and cultural centers. Its iconic sites include skyscrapers such as the Empire State Building and sprawling Central Park. Broadway theater is staged in neon-lit Times Square. </div>
+      </div>
+      <div class="place">
+        <img src="https://www.celebritycruises.com/blog/content/uploads/2022/06/best-places-to-travel-with-friends-costa-rica-punta-uva-1024x575.jpg" alt="Costa Rica">
+        <div class="place-name">Costa Rica</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> costa rica neatly sandwiched between Panama and Nicaragua, with the Pacific Ocean to the west and the Caribbean Sea to the east—offers an abundance of arresting sights. This Central America hotspot ranks among the best places to travel with friends for its heavenly mix of tropical beaches, tangled rainforests, adventure sports, and wildlife. </div>
+      </div>
+      <div class="place">
+        <img src="https://www.celebritycruises.com/blog/content/uploads/2022/06/best-places-to-travel-with-friends-reykjavik-iceland-blue-lagoon-1024x684.jpg" alt="Blue Lagoon">
+        <div class="place-name">Blue Lagoon</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> There are many reasons to love Iceland. One of them is that it’s one of the best places to go on vacation with friends. The shared experiences Iceland offers—from exploring glaciers and trekking across volcanic landscapes to spotting whales and puffins in the wild—are magical.
+
+        </div>
+      </div>
+      <div class="place">
+        <img src="https://www.celebritycruises.com/blog/content/uploads/2022/06/best-places-to-travel-with-friends-bathsheba-beach-barbados-1024x682.jpg" alt="Bathsheba Beech">
+        <div class="place-name">Bathsheba Beech</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description"> On the edge of the Caribbean, Barbados’ eastern seaboard is known for its wild Atlantic-pounded coastline. The island’s west coast is often referred to as the Platinum Coast for its calmer, clear water, pale gold beaches, and luxury condos and hotels.You and your friends could experience both sides of this beautiful island, even during a short stay.
+
+        </div>
+      </div>
+      <div class="place">
+        <img src="https://www.celebritycruises.com/blog/content/uploads/2022/06/places-to-travel-with-friends-kotor-montenegro-1024x684.jpg" alt="Kotor">
+        <div class="place-name">Kotor</div>
+        <div class="more" onclick="toggleDescription(this)">More</div>
+        <div class="description">Montenegro’s Adriatic coast is studded with dreamy towns set against even dreamier backdrops. But the Bay of Kotor is convincingly the country’s crown jewel, making it one of the Mediterranean’s best places to visit with friends.Rent a few two-seater kayaks and paddle around the calm cyan waters  </div>
+      </div>
+  </div>
+</div>
+
+<script>
+  function toggleDescription(el) {
+    const desc = el.nextElementSibling;
+    if (desc.style.display === "none" || desc.style.display === "") {
+      desc.style.display = "block";
+      el.textContent = "Less";
+    } else {
+      desc.style.display = "none";
+      el.textContent = "More";
+    }
+  }
+</script>
+
+</body>
+</html>

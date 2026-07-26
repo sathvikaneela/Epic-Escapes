@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Success</title>
+  <style>
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      background-color: #e0ffe0;
+    }
+    .message-box {
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    h1 {
+      color: green;
+    }
+  </style>
+</head>
+<body>
+  <div class="message-box">
+    <h1 id="successMessage"></h1>
+    <p><a href="login.html">Back to Login</a></p>
+  </div>
+
+  <script>
+    const isLoggedIn = sessionStorage.getItem("isLoggedIn");
+    const successMessage = document.getElementById("successMessage");
+
+    if (isLoggedIn === "true") {
+      successMessage.textContent = "Login successfully!";
+      sessionStorage.removeItem("isLoggedIn"); // Clear after showing
+    } else {
+      successMessage.textContent = "Unauthorized access!";
+    }
+  </script>
+</body>
+</html>
